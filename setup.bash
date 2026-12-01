@@ -6,4 +6,6 @@
 
 chmod u+x ~/Projects/Bash/Mkprj/mkprj
 
-echo "export PATH="~/Projects/Bash/Mkprj/mkprj"
+echo export PATH="$PATH:~/Projects/Bash/Mkprj" >> ~/.zshrc
+
+source ~/.zshrc
